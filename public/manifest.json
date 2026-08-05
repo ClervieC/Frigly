@@ -1,0 +1,26 @@
+{
+  "name": "Frigly",
+  "short_name": "Frigly",
+  "description": "Suivez le frigo de votre foyer à plusieurs, anti-gaspi.",
+  "start_url": "/households",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "993x993",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "993x993",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
